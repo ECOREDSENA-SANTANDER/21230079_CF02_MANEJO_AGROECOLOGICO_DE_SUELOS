@@ -205,7 +205,7 @@
               img(src='@/assets/curso/tema1/22.png')
           .row.justify-content-center.align-items-center(titulo="<em>Compost</em>")
             .col-lg-7.mb-lg-0.mb-4
-              p.mb-0 El #[em compost] es un sustrato orgánico producido a partir de la descomposición controlada de residuos vegetales, estiércoles y otros materiales orgánicos. Se caracteriza por su alto contenido de materia orgánica y nutrientes, contribuyendo al mejoramiento de las propiedades físicas, químicas y biológicas del suelo. El compost favorece la actividad microbiana, mejora la estructura del sustrato y fortalece el crecimiento saludable de las plantas.
+              p.mb-0 El #[em compost] es un sustrato orgánico producido a partir de la descomposición controlada de residuos vegetales, estiércoles y otros materiales orgánicos. Se caracteriza por su alto contenido de materia orgánica y nutrientes, contribuyendo al mejoramiento de las propiedades físicas, químicas y biológicas del suelo. El #[em compost] favorece la actividad microbiana, mejora la estructura del sustrato y fortalece el crecimiento saludable de las plantas.
             .col-lg-4.col-md-8.col-10
               img(src='@/assets/curso/tema1/23.png')
           .row.justify-content-center.align-items-center(titulo="Cascarilla de arroz")
@@ -247,7 +247,7 @@
                 td Consisten en mantener plantas, residuos vegetales o materiales orgánicos sobre la superficie del suelo con el propósito de protegerlo frente a procesos de erosión, pérdida de humedad y cambios bruscos de temperatura. Las coberturas vegetales favorecen la conservación de agua, disminuyen el crecimiento de arvenses y contribuyen al mejoramiento de la actividad biológica y la fertilidad del suelo.
               tr
                 td Rotación de cultivos
-                td Corresponde a la alternancia de diferentes cultivos en una misma área durante distintos ciclos de producción. Esta práctica ayuda a conservar la fertilidad del suelo, disminuir la aparición de plagas y enfermedades y mejorar el aprovechamiento de nutrientes. Además, favorece el equilibrio biológico y fortaleza la sostenibilidad de los sistemas agrícolas.
+                td Corresponde a la alternancia de diferentes cultivos en una misma área durante distintos ciclos de producción. Esta práctica ayuda a conservar la fertilidad del suelo, disminuir la aparición de plagas y enfermedades y mejorar el aprovechamiento de nutrientes. Además, favorece el equilibrio biológico y fortalece la sostenibilidad de los sistemas agrícolas.
               tr
                 td Asociación de cultivos
                 td Consiste en establecer diferentes especies vegetales dentro de un mismo espacio productivo con el fin de aprovechar mejor los recursos disponibles y fortalecer las relaciones biológicas entre plantas. La asociación de cultivos contribuye al control natural de plagas, mejora la cobertura del suelo y favorece la diversidad biológica dentro del sistema agrícola.

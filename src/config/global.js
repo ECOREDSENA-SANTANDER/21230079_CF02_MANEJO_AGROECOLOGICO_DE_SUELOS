@@ -178,33 +178,32 @@ export default {
   ],
   referencias: [
     {
-      referencia:
-        'Ingenierizando. (s. f.). Instrumentos de medición. Ingenierizando.',
+      referencia: 'Ingenierizando. (s. f.). Instrumentos de medición.',
       link: '',
     },
     {
       referencia:
-        'Instituto Colombiano Agropecuario. (s. f.). Índice de normatividad. Instituto Colombiano Agropecuario (ICA).',
+        'Instituto Colombiano Agropecuario. (s. f.). Índice de normatividad.',
       link: '',
     },
     {
       referencia:
-        'Larrosa Arnal. (s. f.). Labranza: qué es y tipos de labranza. Larrosa Arnal.',
+        'Larrosa Arnal. (s. f.). Labranza: qué es y tipos de labranza.',
       link: '',
     },
     {
       referencia:
-        'Lumiform. (s. f.). Buenas prácticas agrícolas: definición, importancia y lista de verificación. Lumiform.',
+        'Lumiform. (s. f.). Buenas prácticas agrícolas: definición, importancia y lista de verificación.',
       link: '',
     },
     {
       referencia:
-        'Ministerio de Ambiente y Desarrollo Sostenible. (s. f.). Normativa ambiental. Ministerio de Ambiente y Desarrollo Sostenible.',
+        'Ministerio de Ambiente y Desarrollo Sostenible. (s. f.). Normativa ambiental.',
       link: '',
     },
     {
       referencia:
-        'SignificadosWeb. (s. f.). Concepto de labranza: qué es, definición. SignificadosWeb.',
+        'SignificadosWeb. (s. f.). Concepto de labranza: qué es, definición.',
       link: '',
     },
   ],
@@ -254,7 +253,7 @@ export default {
           centro: 'Centro Agroturístico - Regional Santander',
         },
         {
-          nombre: 'Maria Alejandra Vera Briceño',
+          nombre: 'María Alejandra Vera Briceño',
           cargo: 'Animadora y productora audiovisual',
           centro: 'Centro Agroturístico - Regional Santander',
         },
@@ -264,7 +263,7 @@ export default {
       titulo: 'VALIDACIÓN RECURSO EDUCATIVO DIGITAL',
       autores: [
         {
-          nombre: 'Yineth González Quintero',
+          nombre: 'Yineth Ibette González Quintero',
           cargo: 'Validadora y vinculadora de recursos educativos digitales',
           centro: 'Centro Agroturístico - Regional Santander',
         },

@@ -23,7 +23,7 @@
       .col-lg-12(data-aos="fade-right")
         img(src='@/assets/curso/tema4/3.png')
     
-    p.mb-5(data-aos="fade-left") Las Buenas Prácticas Agrícolas (BPA) son un conjunto de orientaciones y procedimientos que buscan reducir riesgos de contaminación en la producción agrícola, garantizando la #[b inocuidad y seguridad alimentaria] de los productos. Su implementación responde a la creciente preocupación por enfermedades transmitidas por alimentos, asociadas a microorganismos como #[em Salmonella y Escherichia coli], y a la exigencia de mercados que solicitan sistemas de producción más seguros y controlados. La certificación en BPA permite evidenciar el cumplimiento de criterios de calidad, higiene y sostenibilidad mediante herramientas como listas de chequeo, registros y evaluaciones. Su verificación, a través de la observación y el seguimiento del sistema productivo, permite identificar fortalezas y aspectos de mejora relacionados con el manejo del suelo, los insumos y las condiciones de producción agrícola.
+    p.mb-5(data-aos="fade-left") Las Buenas Prácticas Agrícolas (BPA) son un conjunto de orientaciones y procedimientos que buscan reducir riesgos de contaminación en la producción agrícola, garantizando la #[b inocuidad y seguridad alimentaria] de los productos. Su implementación responde a la creciente preocupación por enfermedades transmitidas por alimentos, asociadas a microorganismos como #[em Salmonella] y #[em Escherichia coli], y a la exigencia de mercados que solicitan sistemas de producción más seguros y controlados. La certificación en BPA permite evidenciar el cumplimiento de criterios de calidad, higiene y sostenibilidad mediante herramientas como listas de chequeo, registros y evaluaciones. Su verificación, a través de la observación y el seguimiento del sistema productivo, permite identificar fortalezas y aspectos de mejora relacionados con el manejo del suelo, los insumos y las condiciones de producción agrícola.
 
     .tit.mb-5(data-aos="fade-right")
       img(:src="require_src('@/assets/curso/tema1/sub.svg')")
@@ -82,19 +82,19 @@
               tr
                 td Conservación del suelo y recursos hídricos
                 td La normatividad ambiental promueve la protección y conservación del suelo y de las fuentes hídricas mediante prácticas orientadas al uso responsable de los recursos naturales. Esto incluye acciones relacionadas con conservación de cobertura vegetal, manejo adecuado del agua, disminución de contaminación y prevención de procesos de degradación del suelo. La protección de estos recursos es fundamental para garantizar la sostenibilidad de los sistemas productivos y la seguridad alimentaria.
-                td Ley 99 de 1993, Decreto 1076 de 2015; Política Nacional para la Gestión Integral del Recurso Hídrico.
+                td Ley 99 de 1993; Decreto 1076 de 2015; Política Nacional para la Gestión Integral del Recurso Hídrico.
               tr
                 td Protección de la biodiversidad
-                td Las normas ambientales buscan proteger las especies de flora y fauna presentes en los ecosistemas agrícolas y rurales. Esto incluye la conservación de bosques, corredores biológicos, cercas vivas e hábitats naturales que favorecen el equilibrio ecológico y la sostenibilidad ambiental. La protección de la biodiversidad fortalece procesos naturales como polinización, control biológico y conservación de recursos genéticos.
+                td Las normas ambientales buscan proteger las especies de flora y fauna presentes en los ecosistemas agrícolas y rurales. Esto incluye la conservación de bosques, corredores biológicos, cercas vivas y hábitats naturales que favorecen el equilibrio ecológico y la sostenibilidad ambiental. La protección de la biodiversidad fortalece procesos naturales como polinización, control biológico y conservación de recursos genéticos.
                 td Ley 99 de 1993; Convenio sobre Diversidad Biológica adoptado por Ley 165 de 1994; Decreto 1076 de 2015.
               tr
                 td Manejo adecuado de residuos y sustancias contaminantes
                 td La legislación ambiental establece lineamientos para el manejo responsable de residuos agrícolas, envases, sustancias químicas y materiales contaminantes, con el fin de evitar afectaciones al suelo, al agua y a la salud humana. Estas medidas incluyen almacenamiento seguro, disposición adecuada y reducción de riesgos asociados al uso de insumos agrícolas.
-                td Resolución 2184 de 2019, Decreto 1076 de 2015; Resolución ICA 30021 de 2017 sobre BPA
+                td Resolución 2184 de 2019; Decreto 1076 de 2015; Resolución ICA 30021 de 2017 sobre BPA.
               tr
                 td Prevención de erosión y degradación ambiental
                 td La normatividad promueve prácticas orientadas a disminuir procesos de erosión, compactación y deterioro del suelo mediante acciones de conservación y manejo sostenible. Entre estas prácticas se encuentran coberturas vegetales, barreras vivas, rotación de cultivos y manejo adecuado de la labranza. La prevención de degradación ambiental contribuye a conservar la fertilidad y productividad del suelo.
-                td Ley 99 de 1993, Decreto 1076 de 2015; Resolución 30021 de 2017 del ICA.
+                td Ley 99 de 1993; Decreto 1076 de 2015; Resolución 30021 de 2017 del ICA.
               tr
                 td Promoción de prácticas agrícolas sostenibles
                 td Las normas ambientales y agropecuarias fomentan la implementación de prácticas productivas responsables que favorezcan el equilibrio entre producción agrícola y conservación ambiental. Estas prácticas incluyen manejo agroecológico, uso eficiente del agua, conservación de suelos y disminución de impactos ambientales negativos.
@@ -166,7 +166,7 @@
                 td El registro de fechas permite llevar control sobre las labores realizadas dentro del sistema productivo, como preparación del suelo, siembra, fertilización, riego, control de arvenses y cosecha. Esta información facilita organizar cronogramas de trabajo y realizar seguimiento al desarrollo de las actividades agrícolas.
               tr
                 td Aplicación de materiales orgánicos e insumos
-                td Los registros relacionados con aplicación de compost, abonos orgánicos, fertilizantes y otros insumos permiten controlar cantidades utilizadas, fechas de aplicación y áreas intervenidas. Esto favorece el manejo responsable de recursos y facilita evaluar resultados sobre el comportamiento del suelo y de los cultivos.
+                td Los registros relacionados con aplicación de #[em compost], abonos orgánicos, fertilizantes y otros insumos permiten controlar cantidades utilizadas, fechas de aplicación y áreas intervenidas. Esto favorece el manejo responsable de recursos y facilita evaluar resultados sobre el comportamiento del suelo y de los cultivos.
               tr
                 td Resultados de seguimiento del suelo
                 td La información obtenida mediante monitoreo agroecológico puede registrarse para analizar variables como humedad, pH, temperatura, materia orgánica y condiciones físicas del suelo. Estos registros permiten comparar cambios a lo largo del tiempo y fortalecer procesos de evaluación y conservación del sistema productivo.
@@ -207,7 +207,7 @@
             tbody
               tr
                 td Uso de abonos orgánicos y biofertilizantes
-                td La utilización de compost, estiércoles, bioles y otros biofertilizantes favorece el mejoramiento de la fertilidad del suelo y fortalece la actividad biológica. Estos materiales aportan nutrientes, mejoran la retención de humedad y contribuyen a reducir el uso de fertilizantes químicos contaminantes.
+                td La utilización de #[em compost,] estiércoles, bioles y otros biofertilizantes favorece el mejoramiento de la fertilidad del suelo y fortalece la actividad biológica. Estos materiales aportan nutrientes, mejoran la retención de humedad y contribuyen a reducir el uso de fertilizantes químicos contaminantes.
               tr
                 td Rotación y asociación de cultivos
                 td La rotación y asociación de cultivos permiten diversificar la producción agrícola, disminuir la presencia de plagas y enfermedades y mejorar el aprovechamiento de nutrientes en el suelo. Estas prácticas favorecen el equilibrio ecológico y fortalecen la sostenibilidad del sistema productivo.

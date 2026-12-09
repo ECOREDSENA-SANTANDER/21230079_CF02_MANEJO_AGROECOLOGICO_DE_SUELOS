@@ -179,7 +179,7 @@ export default {
             },
             {
               id: 'd',
-              texto: 'Compost.',
+              texto: '<em>Compost.</em>',
               esCorrecta: true,
             },
           ],

@@ -7,7 +7,7 @@
     .row.justify-content-center(data-aos="fade-left")
       .col-lg-12.mb-5
         figure
-          img(src="@/assets/curso/sintesis.svg", alt="Técnicas agroecológicas para el manejo y seguimiento del suelo agrícola, organizado en cuatro ejes principales. El primero, “Manejo agroecológico del suelo y aplicación de materiales orgánicos”, incluye características del cultivo, unidades de medida, aplicación de material orgánico, manejo de sustratos y prácticas de conservación del suelo. El segundo eje, “Técnicas y prácticas para el acondicionamiento del suelo agrícola”, abarca la labranza, sus tipos, su relación con la conservación del suelo y la seguridad y salud en el trabajo en labores agrícolas.")
+          img(src="@/assets/curso/sintesis.svg", alt="Técnicas agroecológicas para el manejo y seguimiento del suelo agrícola, organizado en cuatro ejes principales: aplicación de materiales orgánicos, técnicas de acondicionamiento y labranza, seguimiento y control de variables, y verificación de Buenas Prácticas Agrícolas (BPA) y normatividad.")
       .col-auto
         a.anexo.mb-0(:href="obtenerLink('/downloads/Sintesis.pdf')" target="_blank")
           .anexo__icono
