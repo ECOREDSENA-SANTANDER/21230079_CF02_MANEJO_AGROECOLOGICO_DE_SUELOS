@@ -56,7 +56,7 @@ export default {
         nombreRuta: 'tema4',
         numero: '4',
         titulo:
-          'Verificación de Buenas Prácticas Agrícolas y normatividad en el manejo agroecológico del suelo',
+          'Verificación de buenas prácticas agrícolas y normatividad en el manejo agroecológico del suelo',
         desarrolloContenidos: true,
       },
     ],
@@ -86,7 +86,7 @@ export default {
       {
         icono: 'fas fa-file-pdf',
         titulo: 'Descargar PDF',
-        download: 'downloads/dist.pdf',
+        download: 'downloads/21230079_CF02_CFA.pdf',
       },
       {
         icono: 'fas fa-download',
@@ -263,12 +263,12 @@ export default {
       titulo: 'VALIDACIÓN RECURSO EDUCATIVO DIGITAL',
       autores: [
         {
-          nombre: 'Yineth Ibette González Quintero',
+          nombre: 'Laura Paola Gelvez Manosalva',
           cargo: 'Validadora y vinculadora de recursos educativos digitales',
           centro: 'Centro Agroturístico - Regional Santander',
         },
         {
-          nombre: 'Laura Paola Gelvez Manosalva',
+          nombre: 'Sandra Liliana Cristancho Cruz',
           cargo: 'Evaluadora de contenidos inclusivos y accesibles',
           centro: 'Centro Agroturístico - Regional Santander',
         },

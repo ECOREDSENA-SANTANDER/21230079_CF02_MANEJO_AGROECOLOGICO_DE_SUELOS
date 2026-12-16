@@ -5,7 +5,7 @@
     .titulo-principal.color-acento-contenido
       .titulo-principal__numero
         span 4
-      h1 Verificación de Buenas Prácticas Agrícolas y normatividad en el manejo agroecológico del suelo
+      h1 Verificación de buenas prácticas agrícolas y normatividad en el manejo agroecológico del suelo
 
     .row.justify-content-center.align-items-end.mb-5(data-aos="fade-right")
       .col-lg-9
@@ -17,7 +17,7 @@
 
     .tit.mb-5(data-aos="fade-left")
       img(:src="require_src('@/assets/curso/tema1/sub.svg')")
-      h3.mb-0 Verificación de Buenas Prácticas Agrícolas (BPA)
+      h3.mb-0 Verificación de buenas prácticas agrícolas (BPA)
 
     .row.justify-content-center.align-items-center.mb-5
       .col-lg-12(data-aos="fade-right")
