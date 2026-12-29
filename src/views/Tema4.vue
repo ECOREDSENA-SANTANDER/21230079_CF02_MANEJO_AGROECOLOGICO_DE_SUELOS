@@ -11,7 +11,7 @@
       .col-lg-9
         .bg1.p-4.p-lg-5.mb-0
           img.img-t.mb-4(src='@/assets/curso/tema4/2.svg')
-          p.mb-0 La verificación de las Buenas Prácticas Agrícolas (BPA) y de la normatividad en el manejo agroecológico del suelo es fundamental para asegurar actividades agrícolas seguras, responsables y sostenibles. Estas prácticas orientan el uso adecuado de los recursos naturales, el manejo del suelo, la protección ambiental y el uso responsable de insumos, contribuyendo a sistemas productivos más eficientes y a la reducción de riesgos ambientales. Además, el cumplimiento de la normatividad permite evaluar el estado del sistema productivo, verificar el desarrollo correcto de las actividades y promover el mejoramiento continuo en la conservación del suelo y la sostenibilidad agrícola.
+          p.mb-0 La verificación de las buenas prácticas agrícolas (BPA) y de la normatividad en el manejo agroecológico del suelo es fundamental para asegurar actividades agrícolas seguras, responsables y sostenibles. Estas prácticas orientan el uso adecuado de los recursos naturales, el manejo del suelo, la protección ambiental y el uso responsable de insumos, contribuyendo a sistemas productivos más eficientes y a la reducción de riesgos ambientales. Además, el cumplimiento de la normatividad permite evaluar el estado del sistema productivo, verificar el desarrollo correcto de las actividades y promover el mejoramiento continuo en la conservación del suelo y la sostenibilidad agrícola.
       .col-lg-3.d-none.d-lg-block
         img(src='@/assets/curso/tema4/1.png')
 
@@ -23,7 +23,7 @@
       .col-lg-12(data-aos="fade-right")
         img(src='@/assets/curso/tema4/3.png')
     
-    p.mb-5(data-aos="fade-left") Las Buenas Prácticas Agrícolas (BPA) son un conjunto de orientaciones y procedimientos que buscan reducir riesgos de contaminación en la producción agrícola, garantizando la #[b inocuidad y seguridad alimentaria] de los productos. Su implementación responde a la creciente preocupación por enfermedades transmitidas por alimentos, asociadas a microorganismos como #[em Salmonella] y #[em Escherichia coli], y a la exigencia de mercados que solicitan sistemas de producción más seguros y controlados. La certificación en BPA permite evidenciar el cumplimiento de criterios de calidad, higiene y sostenibilidad mediante herramientas como listas de chequeo, registros y evaluaciones. Su verificación, a través de la observación y el seguimiento del sistema productivo, permite identificar fortalezas y aspectos de mejora relacionados con el manejo del suelo, los insumos y las condiciones de producción agrícola.
+    p.mb-5(data-aos="fade-left") Las buenas prácticas agrícolas (BPA) son un conjunto de orientaciones y procedimientos que buscan reducir riesgos de contaminación en la producción agrícola, garantizando la #[b inocuidad y seguridad alimentaria] de los productos. Su implementación responde a la creciente preocupación por enfermedades transmitidas por alimentos, asociadas a microorganismos como #[em Salmonella] y #[em Escherichia coli], y a la exigencia de mercados que solicitan sistemas de producción más seguros y controlados. La certificación en BPA permite evidenciar el cumplimiento de criterios de calidad, higiene y sostenibilidad mediante herramientas como listas de chequeo, registros y evaluaciones. Su verificación, a través de la observación y el seguimiento del sistema productivo, permite identificar fortalezas y aspectos de mejora relacionados con el manejo del suelo, los insumos y las condiciones de producción agrícola.
 
     .tit.mb-5(data-aos="fade-right")
       img(:src="require_src('@/assets/curso/tema1/sub.svg')")
@@ -34,7 +34,7 @@
         AcordionA.press(tipo="b" clase-tarjeta="tarjeta tarjeta--grey")
           .row.align-items-center(titulo="Permite identificar prácticas adecuadas e inadecuadas dentro del sistema productivo")
             .col-lg-12
-              p.mb-0 La verificación de las Buenas Prácticas Agrícolas facilita reconocer si las actividades desarrolladas en el sistema productivo se realizan de manera correcta y acorde con criterios agroecológicos. Esto permite identificar fortalezas, corregir errores y establecer acciones de mejora relacionadas con manejo del suelo, uso de insumos, organización del trabajo y conservación ambiental.
+              p.mb-0 La verificación de las buenas prácticas agrícolas facilita reconocer si las actividades desarrolladas en el sistema productivo se realizan de manera correcta y acorde con criterios agroecológicos. Esto permite identificar fortalezas, corregir errores y establecer acciones de mejora relacionadas con manejo del suelo, uso de insumos, organización del trabajo y conservación ambiental.
           .row.align-items-center(titulo="Favorece el cumplimiento de normas ambientales y de seguridad agrícola")
             .col-lg-12
               p.mb-0 La aplicación y seguimiento de las BPA contribuyen al cumplimiento de normas orientadas a la protección del ambiente, el manejo responsable de los recursos naturales y la seguridad de las personas durante las labores agrícolas. Esto ayuda a prevenir riesgos de contaminación, accidentes y afectaciones relacionadas con prácticas inadecuadas dentro del sistema productivo.
@@ -43,7 +43,7 @@
               p.mb-0 La verificación permite realizar un control más organizado sobre las actividades desarrolladas en el sistema agrícola, facilitando el seguimiento de prácticas relacionadas con fertilización, conservación del suelo, manejo del agua y uso de herramientas e insumos. Este proceso contribuye a evaluar resultados y fortalecer el manejo sostenible del sistema productivo.
           .row.align-items-center(titulo="Contribuye a mejorar la organización y eficiencia del sistema productivo")
             .col-lg-12
-              p.mb-0 La implementación de Buenas Prácticas Agrícolas favorece la planificación y organización de las actividades productivas, permitiendo optimizar recursos, mejorar procesos de trabajo y aumentar la eficiencia en las labores agrícolas. Un sistema organizado facilita el cumplimiento de actividades y fortalece la productividad agrícola.
+              p.mb-0 La implementación de buenas prácticas agrícolas favorece la planificación y organización de las actividades productivas, permitiendo optimizar recursos, mejorar procesos de trabajo y aumentar la eficiencia en las labores agrícolas. Un sistema organizado facilita el cumplimiento de actividades y fortalece la productividad agrícola.
           .row.align-items-center(titulo="Fortalece la sostenibilidad y conservación de los recursos naturales")
             .col-lg-12
               p.mb-0 Las BPA promueven prácticas orientadas a conservar el suelo, proteger fuentes hídricas, mantener la biodiversidad y reducir impactos ambientales negativos. Esto contribuye al desarrollo de sistemas agrícolas más sostenibles, resilientes y responsables con el ambiente y con las necesidades del territorio.
@@ -147,7 +147,7 @@
       img(:src="require_src('@/assets/curso/tema1/sub.svg')")
       h3.mb-0 Manejo de formatos y registros agrícolas
 
-    p.mb-5(data-aos="fade-right") Los formatos y registros agrícolas son herramientas clave para la organización, control y seguimiento de las actividades en los sistemas productivos, ya que permiten recopilar y organizar información sobre labores agrícolas, manejo del suelo, insumos y condiciones ambientales. Su uso facilita el control de las actividades, la evaluación de resultados y la toma de decisiones basadas en información confiable. En el manejo agroecológico del suelo, permiten documentar prácticas como la aplicación de materia orgánica y el seguimiento de variables agroecológicas, apoyando la sostenibilidad del sistema. Además, contribuyen a la eficiencia productiva, la trazabilidad y el cumplimiento de las Buenas Prácticas Agrícolas y la normatividad ambiental.
+    p.mb-5(data-aos="fade-right") Los formatos y registros agrícolas son herramientas clave para la organización, control y seguimiento de las actividades en los sistemas productivos, ya que permiten recopilar y organizar información sobre labores agrícolas, manejo del suelo, insumos y condiciones ambientales. Su uso facilita el control de las actividades, la evaluación de resultados y la toma de decisiones basadas en información confiable. En el manejo agroecológico del suelo, permiten documentar prácticas como la aplicación de materia orgánica y el seguimiento de variables agroecológicas, apoyando la sostenibilidad del sistema. Además, contribuyen a la eficiencia productiva, la trazabilidad y el cumplimiento de las buenas prácticas agrícolas y la normatividad ambiental.
 
     .row.justify-content-center.align-items-center.mb-5(data-aos="fade-left")
       .col-lg-12

@@ -22,7 +22,7 @@ export default {
       tema: 'Prueba sobre técnicas agroecológicas para el manejo del suelo agrícola',
       titulo: 'Cuestionario',
       introduccion:
-        '<b> Objetivo:</b> evaluar los conocimientos relacionados con las técnicas agroecológicas para el manejo, conservación y seguimiento del suelo agrícola, mediante el reconocimiento de prácticas sostenibles, variables agroecológicas, Buenas Prácticas Agrícolas y procesos de monitoreo dentro de los sistemas productivos.',
+        '<b> Objetivo:</b> evaluar los conocimientos relacionados con las técnicas agroecológicas para el manejo, conservación y seguimiento del suelo agrícola, mediante el reconocimiento de prácticas sostenibles, variables agroecológicas, buenas prácticas agrícolas y procesos de monitoreo dentro de los sistemas productivos.',
       barajarPreguntas: true,
       titulo_aprobado: '¡BUEN TRABAJO!',
       titulo_reprobado: 'VUELVA A INTENTARLO',
@@ -510,7 +510,7 @@ export default {
         },
         {
           id: 16,
-          texto: '¿Cuál es un beneficio de las Buenas Prácticas Agrícolas?',
+          texto: '¿Cuál es un beneficio de las buenas prácticas agrícolas?',
           imagen: '@/assets/actividad/imagen6.png',
           barajarRespuestas: true,
           opciones: [
