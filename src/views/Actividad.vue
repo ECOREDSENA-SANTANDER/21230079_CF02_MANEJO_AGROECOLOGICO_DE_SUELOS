@@ -574,28 +574,32 @@ export default {
         },
         {
           id: 18,
-          texto: '¿Qué elemento protege al trabajador agrícola?',
+          texto:
+            'Durante una jornada de guadañeo, un trabajador agrícola debe utilizar elementos de protección personal para reducir la exposición a riesgos derivados de la proyección de partículas, el contacto con objetos y la caída de ramas. ¿Cuál combinación de elementos ofrece mayor protección para el desarrollo seguro de esta actividad?',
           imagen: '@/assets/actividad/imagen8.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Casco.',
+              texto:
+                'Casco de seguridad, gafas de protección, protección auditiva y botas de seguridad.',
               esCorrecta: true,
             },
             {
               id: 'b',
-              texto: 'Cuchilla.',
+              texto:
+                'Guantes de carnaza, botas de caucho y uniforme de trabajo.',
               esCorrecta: false,
             },
             {
               id: 'c',
-              texto: 'Guadaña.',
+              texto: 'Gafas de protección, tapabocas y delantal impermeable.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto: 'Fertilizante.',
+              texto:
+                'Chaleco reflectivo, cinturón de herramientas y botas de seguridad.',
               esCorrecta: false,
             },
           ],
@@ -606,28 +610,33 @@ export default {
         },
         {
           id: 19,
-          texto: '¿Qué permite evaluar la humedad del suelo?',
+          texto:
+            'En el desarrollo de actividades agrícolas, el trabajador realiza mediciones periódicas de la humedad del suelo para conocer sus condiciones y determinar si requiere ajustes en el manejo del cultivo. ¿Cuál es el principal propósito de realizar este seguimiento?',
           imagen: '@/assets/actividad/imagen9.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Seguimiento de variables agroecológicas.',
+              texto:
+                'Identificar las condiciones del suelo para orientar las decisiones sobre el manejo del cultivo.',
               esCorrecta: true,
             },
             {
               id: 'b',
-              texto: 'Tala de árboles.',
+              texto:
+                'Determinar la cantidad de árboles que deben retirarse del terreno.',
               esCorrecta: false,
             },
             {
               id: 'c',
-              texto: 'Eliminación de registros.',
+              texto:
+                'Establecer los procedimientos para eliminar los registros de producción.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto: 'Quema de residuos.',
+              texto:
+                'Identificar los residuos que deben someterse a procesos de quema.',
               esCorrecta: false,
             },
           ],
